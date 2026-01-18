@@ -1,0 +1,17 @@
+{
+    // 让 Lua 插件明白 love 是全局存在的，别报错
+    "Lua.diagnostics.globals": [
+        "love"
+    ],
+    // 开启自动补全和 API 文档提示
+    "Lua.workspace.checkThirdParty": "Apply",
+    "Lua.runtime.version": "LuaJIT", 
+    "Lua.workspace.library": [
+        "${3rd}/love2d/library"
+    ],
+    // 强制开启语义高亮，让代码更好看
+    "editor.semanticHighlighting.enabled": true,
+    "Lua.diagnostics.disable": [
+        "trailing-space"
+    ]
+}
